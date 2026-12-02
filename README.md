@@ -4,7 +4,7 @@ Projeto do **Desafio Técnico – IA e Automação (KODIE)**. Uma API em FastAPI
 
 ## 1. Apresentação da Ideia
 
-> ✏️ **Preencha com suas palavras.** Sugestão: conte que você já viu (ou imaginou) pequenas empresas em que uma pessoa lê cada mensagem do WhatsApp/e-mail e repassa manualmente aos setores, e que isso é lento e sujeito a erros. A ideia nasceu de querer automatizar essa triagem.
+> ✏️ API para automatizar o processo de triagem de pequenas empresas em que uma pessoa lê cada mensagem do WhatsApp/e-mail e repassa manualmente aos setores, e que isso é lento e sujeito a erros. A ideia nasceu de querer automatizar essa triagem.
 
 ## 2. Problema Escolhido
 
@@ -66,10 +66,9 @@ O prompt (`app/prompts.py`) define: papel, categorias com definições, critéri
 ```
 
 ### Automação (Make)
-Veja o passo a passo e a lista de prints em [`docs/make-guide.md`](docs/make-guide.md).
 
-### Documentação visual
-> ✏️ Adicione os prints em `docs/prints/` e referencie aqui, com uma breve descrição de cada um (fluxo completo, execução bem-sucedida, configuração de cada módulo e dados de cada etapa).
+<img width="379" height="340" alt="image" src="https://github.com/user-attachments/assets/f69132b1-1157-4205-9704-95035d663783" />
+
 
 ## 6. Como Executar
 
