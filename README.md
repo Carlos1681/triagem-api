@@ -67,7 +67,8 @@ O prompt (`app/prompts.py`) define: papel, categorias com definições, critéri
 
 ### Automação (Make)
 
-<img width="379" height="340" alt="image" src="https://github.com/user-attachments/assets/f69132b1-1157-4205-9704-95035d663783" />
+<img width="428" height="277" alt="image" src="https://github.com/user-attachments/assets/857191fc-640a-4825-9498-f836a4841b95" />
+
 
 
 ## 6. Como Executar
