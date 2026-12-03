@@ -72,13 +72,13 @@ O prompt (`app/prompts.py`) define: papel, categorias com definições, critéri
 Prints dos testes realizados:
 
 <img width="448" height="364" alt="image" src="https://github.com/user-attachments/assets/4d5e5d75-0389-406d-863b-7f6664a60ac4" />
-
+<br>
 <img width="638" height="361" alt="image" src="https://github.com/user-attachments/assets/a40886da-1887-4126-b82d-2e76a444ae4f" />
-
+<br>
 <img width="502" height="369" alt="image" src="https://github.com/user-attachments/assets/56e5a695-39c8-443b-807c-aa68707f0f1b" />
-
+<br>
 <img width="482" height="357" alt="image" src="https://github.com/user-attachments/assets/9da357ce-49cc-4105-96de-bf843c31a868" />
-
+<br>
 <img width="464" height="359" alt="image" src="https://github.com/user-attachments/assets/91b446e1-5f6d-41c5-a4da-12efe36a5a9f" />
 
 
