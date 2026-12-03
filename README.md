@@ -89,7 +89,7 @@ Python 3.10+ e uma chave de API do Gemini (gratuita para começar em https://ais
 
 ### Local
 ```bash
-git clone <url-do-seu-repositorio>
+git clone git@github.com:Carlos1681/triagem-api.git
 cd triagem-ia
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
